@@ -33,6 +33,7 @@ In 1982, the University of New Mexico's Anthropology Department was ranked among
 
 ## Files from the Archive
 ![Alt text](archive-article.jpg)
+*Figure 1: 75 years in the making article from 2004*
 
 {% assign images =
 "sample-archive-photo.jpg,
