@@ -8,7 +8,7 @@ header-caption: Maxwell Museum
 
 # Fill these in later, once your research is under way.
 card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+start: 1927                                   # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
@@ -56,8 +56,8 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
 
 
 {% capture bibliography %}
--https://anthropology.unm.edu/about-us/department-timeline.html
--https://anthropology.unm.edu/about-us/history.html
+-https://anthropology.unm.edu/about-us/department-timeline.html\
+-https://anthropology.unm.edu/about-us/history.html\
 -University of New Mexico. Dept. of Facility Planning Records, Box 1. Center for Southwest Research, University Libraries, University of New Mexico
 {% endcapture %}
 
