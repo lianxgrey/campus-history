@@ -32,8 +32,7 @@ The department's academic structure continued to evolve over the following decad
 In 1982, the University of New Mexico's Anthropology Department was ranked among the top ten anthropology programs in the United States by the National Academy of Sciences. This recognition highlighted the department's contributions to academic research and its importance within the broader field.
 
 ## Files from the Archive
-![Alt text](archive-article.jpg)
-:--: 
+![Alt text](archive-article.jpg)\
 *Figure 1: 75 years in the making article from 2004*
 
 {% assign images =
