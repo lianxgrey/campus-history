@@ -13,7 +13,7 @@ start:                                   # the year your story begins, shown on 
 # Leave this line as it is.
 layout: essay
 ---
-
+## History
 
 In 1927, President James Zimmerman founded the UNM Anthropology department. At the time, they offered 3 courses: General Anthropology, American Anthropology, and Social Anthropology. The department would later go on to expand the scope of the courses they offered and the program became a center for anthropological education, research, and public engagement in New Mexico.
 
@@ -25,11 +25,14 @@ Further development took place in 1972, when renovations and an expansion of the
 
 In 1975, the department developed four major subfields, each with associated undergraduate and graduate programs: Archaeology, Biological Anthropology, Ethnology, and Linguistic Anthropology. These areas provided students with opportunities to examine humanity through different approaches, ranging from ancient civilizations and cultural traditions to human biology and language.
 
+## Recent Development
+
 The department's academic structure continued to evolve over the following decades. The changes included the following; Human Evolutionary Ecology was added as a fifth subfield in 1992, In 1996, Linguistic Anthropology merged into Ethnology, and in 2007, Biological Anthropology and Human Evolutionary Ecology combined to form Evolutionary Anthropology. These changes allowed for a broader development of anthropological research and increasingly the interdisciplinary nature of the field. Today, the department's three primary subfields are Archaeology, Ethnology, and Evolutionary Anthropology.
 
 In 1982, the University of New Mexico's Anthropology Department was ranked among the top ten anthropology programs in the United States by the National Academy of Sciences. This recognition highlighted the department's contributions to academic research and its importance within the broader field.
 
-
+## Files from the Archive
+![Alt text](archive-article.jpg)
 
 {% assign images =
 "sample-archive-photo.jpg,
