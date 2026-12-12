@@ -15,52 +15,19 @@ layout: essay
 ---
 
 
-Department was founded in 1927 by President James Zimmerman and offered 3 courses:
-General Anthropology
-American Archaeology
-Social Anthropology
-Welcomed one of the first female anthropology professors in US history in 1935
-1961 department begins moving into the former student union building
-space is set up for artifact collections and displays
-classes taught in the former ballroom could seat up to 600 students.
-1972 Renovation and expansion of the Anthropology Museum completed
-volunteer program running a small gift shop
-reopened as the Maxwell Museum of Anthropology through donations
-1973 The Maxwell Museum of Anthropology receives its first accreditation from the American Association of Museums
-1982 The UNM Department of Anthropology is ranked in the top 10 anthropology programs in the United States by the National Academy of Sciences
+In 1927, President James Zimmerman founded the UNM Anthropology department. At the time, they offered 3 courses: General Anthropology, American Anthropology, and Social Anthropology. The department would later go on to expand the scope of the courses they offered and the program became a center for anthropological education, research, and public engagement in New Mexico.
 
-history of UNM anthropology
+In 1932, the Museum of Anthropology became one of Albuquerque's first public museums. As the department continued to grow, it welcomed one of the first female anthropology professors in the United States in 1935, Dr. Florence Hawley Ellis.
 
-Museum of Anthropology became Albuquerque’s first public museum in 1932
-Developed four subfields with associated undergraduate and graduate programs in 1975:
-Archaeology
-Biological Anthropology
-Ethnology
-Linguistic Anthropology
-Human Evolutionary Ecology, added in 1992
-Linguistic Anthropology merged into Ethnology in 1996
-Biological Anthropology and Human Evolutionary Ecology merged as Evolutionary Anthropology in 2007
-Created subfields:
-Archaeology
-Ethnology
-Evolutionary Anthropology
+In 1961 the Anthropology Department began moving into the university's former Student Union building. The new space provided room for artifact collections, museum displays, and expanded classroom instruction. Its former ballroom was even converted into a classroom capable of seating up to 600 students, allowing it to serve both the department's growing academic needs and its expanding museum collections.
 
-Archive
+Further development took place in 1972, when renovations and an expansion of the Anthropology Museum were completed. Supported by donations, the museum became known as the Maxwell Museum of Anthropology. It also developed a volunteer program that operated a small gift shop, acting as a way to support the museum while also connecting with the general public. In 1973, the Maxwell Museum received its first accreditation from the American Association of Museums, recognizing its growing institutional presence and professional standards.
 
-Response to the former SUB being developed into the anthropology building
-Page 8 article
-Page 10 poem
-Floorplan
-Page 9
-Museum article
-Page 11
-75th anniversary article
-Page 14
-Pictures
-Page 15
-Page 1-5
-Formal grand opening announcement
-Page 6
+In 1975, the department developed four major subfields, each with associated undergraduate and graduate programs: Archaeology, Biological Anthropology, Ethnology, and Linguistic Anthropology. These areas provided students with opportunities to examine humanity through different approaches, ranging from ancient civilizations and cultural traditions to human biology and language.
+
+The department's academic structure continued to evolve over the following decades. The changes included the following; Human Evolutionary Ecology was added as a fifth subfield in 1992, In 1996, Linguistic Anthropology merged into Ethnology, and in 2007, Biological Anthropology and Human Evolutionary Ecology combined to form Evolutionary Anthropology. These changes allowed for a broader development of anthropological research and increasingly the interdisciplinary nature of the field. Today, the department's three primary subfields are Archaeology, Ethnology, and Evolutionary Anthropology.
+
+In 1982, the University of New Mexico's Anthropology Department was ranked among the top ten anthropology programs in the United States by the National Academy of Sciences. This recognition highlighted the department's contributions to academic research and its importance within the broader field.
 
 
 
