@@ -3,7 +3,7 @@
 title: History of the Anthropology Department
 author: Lian Warner
 category: Academic Building                  # change to a category from the student guide
-header-image: maxwell-museum.jpeg   # the filename of your own image
+header-image: maxwell-museum.jpg   # the filename of your own image
 header-caption: Maxwell Museum
 
 # Fill these in later, once your research is under way.
